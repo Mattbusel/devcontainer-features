@@ -1,0 +1,10 @@
+{
+    "throng-verified-check": {
+        "image": "mcr.microsoft.com/devcontainers/rust:1-bookworm",
+        "features": {
+            "throng": {
+                "version": "0.5.0"
+            }
+        }
+    }
+}
