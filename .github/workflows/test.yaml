@@ -17,6 +17,7 @@ jobs:
           - tokio-prompt-orchestrator
           - every-other-token
           - tensorust-mcp
+          - throng
         baseImage:
           - debian:latest
           - ubuntu:latest
@@ -37,6 +38,7 @@ jobs:
       matrix:
         features:
           - llm-dash
+          - throng
     steps:
       - uses: actions/checkout@v4
 

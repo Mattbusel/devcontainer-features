@@ -1,0 +1,39 @@
+{
+    "id": "throng",
+    "version": "1.0.0",
+    "name": "throng (verified AI coding-agent swarm)",
+    "description": "Installs throng, a Rust swarm of AI coding agents that hands back only changes that passed your real build and tests. `throng check` runs a verified build-and-test of the repo with no model or key; `throng run` and `throng -p` run agents on Claude Code, Anthropic, OpenAI or Ollama.",
+    "documentationURL": "https://github.com/Mattbusel/devcontainer-features/blob/main/docs/throng.md",
+    "licenseURL": "https://github.com/Mattbusel/throng/blob/main/LICENSE",
+    "keywords": [
+        "ai",
+        "agents",
+        "coding-agent",
+        "swarm",
+        "llm",
+        "claude",
+        "mcp",
+        "testing",
+        "cli"
+    ],
+    "options": {
+        "version": {
+            "type": "string",
+            "proposals": [
+                "latest",
+                "0.5.0"
+            ],
+            "default": "latest",
+            "description": "Release to install, e.g. 0.5.0. 'latest' follows the newest GitHub release of Mattbusel/throng."
+        }
+    },
+    "containerEnv": {
+        "THRONG_HOME": "/usr/local/share/throng-home"
+    },
+    "installsAfter": [
+        "ghcr.io/devcontainers/features/common-utils",
+        "ghcr.io/devcontainers/features/rust",
+        "ghcr.io/devcontainers/features/python",
+        "ghcr.io/devcontainers/features/node"
+    ]
+}
